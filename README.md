@@ -11,7 +11,7 @@ Kod źródłowy gry jest w osobnym, prywatnym repozytorium.
 
 ## Eksplorator (Android)
 
-Przeglądarka plików w stylu Eksploratora Windows: pasek ścieżki, kopiuj/wytnij/wklej, zmiana nazwy, usuwanie, udostępnianie, właściwości, sortowanie, wyszukiwanie w podfolderach, miniatury zdjęć.
+Przeglądarka plików w stylu Eksploratora Windows: pasek ścieżki, kopiuj/wytnij/wklej, zmiana nazwy, usuwanie, udostępnianie, właściwości, sortowanie, wyszukiwanie w podfolderach, ostatnio dodane pliki, widok listy lub dużych ikon, miniatury zdjęć.
 
 - Pobierz: [eksplorator.apk](eksplorator/eksplorator.apk) (Android 7 lub nowszy). Po pierwszym uruchomieniu udziel dostępu do wszystkich plików.
 
