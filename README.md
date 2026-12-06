@@ -8,3 +8,11 @@ Publiczne pliki do pobrania.
 - [`kolko-i-krzyzyk/version.json`](kolko-i-krzyzyk/version.json) mówi zainstalowanej aplikacji, jaka wersja jest najnowsza. Na tej podstawie gra przy uruchomieniu proponuje aktualizację.
 
 Kod źródłowy gry jest w osobnym, prywatnym repozytorium.
+
+## Eksplorator (Android)
+
+Przeglądarka plików w stylu Eksploratora Windows: pasek ścieżki, kopiuj/wytnij/wklej, zmiana nazwy, usuwanie, udostępnianie, właściwości, sortowanie, wyszukiwanie w podfolderach, miniatury zdjęć.
+
+- Pobierz: [eksplorator.apk](eksplorator/eksplorator.apk) (Android 7 lub nowszy). Po pierwszym uruchomieniu udziel dostępu do wszystkich plików.
+
+Kod źródłowy aplikacji jest w osobnym, prywatnym repozytorium.
