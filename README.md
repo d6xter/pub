@@ -20,7 +20,7 @@ Kod źródłowy aplikacji jest w osobnym, prywatnym repozytorium.
 ## Airplane Games (Android)
 
 Gry dla 2–6 osób bez internetu – przez Bluetooth (działa w trybie samolotowym) albo Wi-Fi / hotspot:
-Makao, Texas Hold'em, Tysiąc, Kalambury, Kapibum i Mayday!. Polski i angielski.
+Makao, Texas Hold'em, Tysiąc, Kalambury, Kapibum, Mayday! i Literka P. Polski i angielski.
 
 - Pobierz najnowszą wersję: [airplane-games.apk](airplane-games/airplane-games.apk) (Android 5 lub nowszy)
 - [`airplane-games/version.json`](airplane-games/version.json) mówi zainstalowanej aplikacji, jaka wersja jest najnowsza.
