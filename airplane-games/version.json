@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "3.0",
+  "versionCode": 16,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51932610,
+  "apkSize": 51933170,
   "notes": {
-    "en": "New game: Letter S – describe the word using only words starting with S (P in Polish).",
-    "pl": "Nowa gra: Literka P – opisz słowo, używając tylko słów na literę P."
+    "en": "Fixed: updates on phones that block quiet self-updates now ask for confirmation instead.",
+    "pl": "Poprawka: na telefonach, które blokują cichą aktualizację, aplikacja prosi teraz o potwierdzenie."
   }
 }
