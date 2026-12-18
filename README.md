@@ -9,14 +9,21 @@ Publiczne pliki do pobrania.
 
 Kod źródłowy gry jest w osobnym, prywatnym repozytorium.
 
+## Eksplorator (Android)
+
+Przeglądarka plików w stylu Eksploratora Windows: pasek ścieżki, kopiuj/wytnij/wklej, zmiana nazwy, usuwanie, udostępnianie, właściwości, sortowanie, wyszukiwanie w podfolderach, ostatnio dodane pliki, widok listy lub dużych ikon, miniatury zdjęć.
+
+- Pobierz: [eksplorator.apk](eksplorator/eksplorator.apk) (Android 7 lub nowszy). Po pierwszym uruchomieniu udziel dostępu do wszystkich plików.
+
+Kod źródłowy aplikacji jest w osobnym, prywatnym repozytorium.
+
 ## Airplane Games (Android)
 
 Gry dla 2–6 osób bez internetu – przez Bluetooth (działa w trybie samolotowym) albo Wi-Fi / hotspot:
 Makao, Texas Hold'em, Tysiąc, Kalambury, Kapibum i Mayday!. Polski i angielski.
 
-- Pobierz najnowszą wersję: [Wydania Airplane Games](https://github.com/d6xter/pub/releases?q=airplane-games&expanded=true) – plik `airplane-games.apk` (Android 5 lub nowszy)
-- Aplikacja sama sprawdza na tej stronie, czy jest nowsza wersja (wydania z tagiem `airplane-games-vX.Y`),
-  pobiera ją i instaluje jako aktualizację – bez przeglądarki i menedżera plików, z zachowaniem ustawień.
-- Plik APK jest za duży (ok. 52 MB), żeby trzymać go w repozytorium, dlatego jest dołączany do wydań.
+- Pobierz najnowszą wersję: [airplane-games.apk](airplane-games/airplane-games.apk) (Android 5 lub nowszy)
+- [`airplane-games/version.json`](airplane-games/version.json) mówi zainstalowanej aplikacji, jaka wersja jest najnowsza.
+  Gra sama pobiera nową wersję i instaluje ją jako aktualizację – bez przeglądarki i menedżera plików, z zachowaniem ustawień.
 
 Kod źródłowy gry jest w osobnym, prywatnym repozytorium.
