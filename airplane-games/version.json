@@ -1,12 +1,12 @@
 {
-  "versionCode": 32,
-  "versionName": "4.7",
+  "versionCode": 33,
+  "versionName": "4.8",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52016600,
+  "apkSize": 52018630,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26076744,
+  "apkSize64": 26078770,
   "notes": {
-    "en": "Kapibum Arena: new fire-beam flames and a punchy explosion sound on every bomb.",
-    "pl": "Kapibum Arena: nowe płomienie w kształcie ognistych promieni i mocny dźwięk wybuchu każdej bomby."
+    "en": "Kapibum Arena: swap the arrows and the bomb button (in Settings or with the ⇄ button during the game).",
+    "pl": "Kapibum Arena: zamiana strzałek i przycisku bomby (w Ustawieniach albo przyciskiem ⇄ w trakcie gry)."
   }
 }
