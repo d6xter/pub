@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "3.3",
+  "versionCode": 19,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51950355,
+  "apkSize": 51952724,
   "notes": {
-    "en": "No-Go Words: twice as many cards (160 per language).",
-    "pl": "Zakazane słowa: dwa razy więcej kart (ok. 160)."
+    "en": "Lists scroll with a finger anywhere (also over the game tiles); bigger scrollbar.",
+    "pl": "Listy przewijasz palcem w dowolnym miejscu (także po kafelkach gier); większy suwak."
   }
 }
