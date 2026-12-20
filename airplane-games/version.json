@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "3.1",
+  "versionCode": 17,
+  "versionName": "3.2",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51933170,
+  "apkSize": 51943169,
   "notes": {
-    "en": "Fixed: updates on phones that block quiet self-updates now ask for confirmation instead.",
-    "pl": "Poprawka: na telefonach, które blokują cichą aktualizację, aplikacja prosi teraz o potwierdzenie."
+    "en": "New game: No-Go Words – explain the word without its 4 forbidden words.",
+    "pl": "Nowa gra: Zakazane słowa – wytłumacz hasło bez 4 zakazanych słów."
   }
 }
