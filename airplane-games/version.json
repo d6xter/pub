@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "3.6",
+  "versionCode": 22,
+  "versionName": "3.7",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51979943,
+  "apkSize": 51982302,
   "notes": {
-    "en": "Kapibum Arena now plays in landscape: fixed arrow pad on the left, bomb button on the right. Smarter bots.",
-    "pl": "Kapibum Arena w poziomie: stały krzyżak ze strzałkami po lewej, bomba po prawej. Sprytniejsze boty."
+    "en": "Kapibum Arena: the bomb button now looks like a real bomb with a burning fuse.",
+    "pl": "Kapibum Arena: przycisk bomby wygląda jak prawdziwa bomba z palącym się lontem."
   }
 }
