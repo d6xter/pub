@@ -1,12 +1,12 @@
 {
-  "versionCode": 34,
-  "versionName": "4.9",
+  "versionCode": 35,
+  "versionName": "5.0",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52019744,
+  "apkSize": 52022880,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26079892,
+  "apkSize64": 26083026,
   "notes": {
-    "en": "New Kapibum Arena icon with the walking capybara.",
-    "pl": "Nowa ikona Kapibum Arena z chodzącą kapibarą."
+    "en": "Texas Hold'em: a real casino table – leather rail, wooden trim, felt and a gold betting line.",
+    "pl": "Texas Hold'em: prawdziwy stół kasynowy – skórzana banda, drewniane wykończenie, sukno i złota linia zakładów."
   }
 }
