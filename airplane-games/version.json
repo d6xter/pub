@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "3.2",
+  "versionCode": 18,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51943169,
+  "apkSize": 51950355,
   "notes": {
-    "en": "New game: No-Go Words – explain the word without its 4 forbidden words.",
-    "pl": "Nowa gra: Zakazane słowa – wytłumacz hasło bez 4 zakazanych słów."
+    "en": "No-Go Words: twice as many cards (160 per language).",
+    "pl": "Zakazane słowa: dwa razy więcej kart (ok. 160)."
   }
 }
