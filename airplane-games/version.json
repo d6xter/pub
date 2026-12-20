@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "3.7",
+  "versionCode": 23,
+  "versionName": "3.8",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51982302,
+  "apkSize": 51988445,
   "notes": {
-    "en": "Kapibum Arena: the bomb button now looks like a real bomb with a burning fuse.",
-    "pl": "Kapibum Arena: przycisk bomby wygląda jak prawdziwa bomba z palącym się lontem."
+    "en": "Kapibum Arena: new walking capybaras – whole body, stepping legs, they turn where they walk; helmet and backpack in the player's colour.",
+    "pl": "Kapibum Arena: nowe chodzące kapibary – całe ciało, ruszające się nogi, obracają się w stronę ruchu; kask i plecak w kolorze gracza."
   }
 }
