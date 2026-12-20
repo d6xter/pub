@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "4.0",
+  "versionCode": 26,
+  "versionName": "4.1",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51994904,
+  "apkSize": 51998787,
   "notes": {
-    "en": "Kapibum Arena: new light pine shipping crates with slats and a capybara paw stamp.",
-    "pl": "Kapibum Arena: nowe jasne skrzynie z sosnowych listew z pieczątką łapki kapibary."
+    "en": "Kapibum Arena: new carved granite walls with bevelled edges.",
+    "pl": "Kapibum Arena: nowe ściany z ciosanego granitu z fazowanymi krawędziami."
   }
 }
