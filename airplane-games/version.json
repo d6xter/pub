@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "3.9",
+  "versionCode": 25,
+  "versionName": "4.0",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51990554,
+  "apkSize": 51994904,
   "notes": {
-    "en": "Kapibum Arena: realistic wooden crates – planks, grain, frame, brace and nails.",
-    "pl": "Kapibum Arena: prawdziwe drewniane skrzynie – deski, słoje, rama, poprzeczka i gwoździe."
+    "en": "Kapibum Arena: new light pine shipping crates with slats and a capybara paw stamp.",
+    "pl": "Kapibum Arena: nowe jasne skrzynie z sosnowych listew z pieczątką łapki kapibary."
   }
 }
