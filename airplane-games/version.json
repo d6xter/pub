@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "3.5",
+  "versionCode": 21,
+  "versionName": "3.6",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51978243,
+  "apkSize": 51979943,
   "notes": {
-    "en": "New game: Kapibum Arena – real-time capybara bomb arena for 2–4 players with power-ups and bots.",
-    "pl": "Nowa gra: Kapibum Arena – akcja na żywo, kapibary saperzy z bombami i ulepszeniami, 2–4 graczy i boty."
+    "en": "Kapibum Arena now plays in landscape: fixed arrow pad on the left, bomb button on the right. Smarter bots.",
+    "pl": "Kapibum Arena w poziomie: stały krzyżak ze strzałkami po lewej, bomba po prawej. Sprytniejsze boty."
   }
 }
