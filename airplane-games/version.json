@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "4.2",
+  "versionCode": 28,
+  "versionName": "4.3",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51999708,
+  "apkSize": 51999693,
   "notes": {
-    "en": "Kapibum Arena: smoother movement – the board is redrawn only when it changes, bots no longer pause on every tile.",
-    "pl": "Kapibum Arena: płynniejszy ruch – plansza rysuje się tylko przy zmianach, boty nie zatrzymują się na każdym polu."
+    "en": "Kapibum Arena: fixed crates not disappearing after explosions on the host's phone.",
+    "pl": "Kapibum Arena: naprawione – skrzynie znowu znikają po wybuchu na telefonie gospodarza."
   }
 }
