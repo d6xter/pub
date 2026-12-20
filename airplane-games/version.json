@@ -1,10 +1,12 @@
 {
-  "versionCode": 28,
-  "versionName": "4.3",
+  "versionCode": 29,
+  "versionName": "4.4",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51999693,
+  "apkSize": 52000061,
+  "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
+  "apkSize64": 26060213,
   "notes": {
-    "en": "Kapibum Arena: fixed crates not disappearing after explosions on the host's phone.",
-    "pl": "Kapibum Arena: naprawione – skrzynie znowu znikają po wybuchu na telefonie gospodarza."
+    "en": "Faster updates: 64-bit phones now download a half-size update, so it installs quicker.",
+    "pl": "Szybsze aktualizacje: telefony 64-bitowe pobierają o połowę mniejszy plik, więc instaluje się szybciej."
   }
 }
