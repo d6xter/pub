@@ -1,12 +1,12 @@
 {
-  "versionCode": 33,
-  "versionName": "4.8",
+  "versionCode": 34,
+  "versionName": "4.9",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52018630,
+  "apkSize": 52019744,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26078770,
+  "apkSize64": 26079892,
   "notes": {
-    "en": "Kapibum Arena: swap the arrows and the bomb button (in Settings or with the ⇄ button during the game).",
-    "pl": "Kapibum Arena: zamiana strzałek i przycisku bomby (w Ustawieniach albo przyciskiem ⇄ w trakcie gry)."
+    "en": "New Kapibum Arena icon with the walking capybara.",
+    "pl": "Nowa ikona Kapibum Arena z chodzącą kapibarą."
   }
 }
