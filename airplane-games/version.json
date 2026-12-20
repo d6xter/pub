@@ -1,12 +1,12 @@
 {
-  "versionCode": 31,
-  "versionName": "4.6",
+  "versionCode": 32,
+  "versionName": "4.7",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52002724,
+  "apkSize": 52016600,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26062871,
+  "apkSize64": 26076744,
   "notes": {
-    "en": "Kapibum Arena: no more hitches on explosions – only the changed board tiles are redrawn.",
-    "pl": "Kapibum Arena: koniec przycinania przy wybuchach – przerysowują się tylko zmienione pola planszy."
+    "en": "Kapibum Arena: new fire-beam flames and a punchy explosion sound on every bomb.",
+    "pl": "Kapibum Arena: nowe płomienie w kształcie ognistych promieni i mocny dźwięk wybuchu każdej bomby."
   }
 }
