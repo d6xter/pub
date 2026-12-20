@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "3.8",
+  "versionCode": 24,
+  "versionName": "3.9",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 51988445,
+  "apkSize": 51990554,
   "notes": {
-    "en": "Kapibum Arena: new walking capybaras – whole body, stepping legs, they turn where they walk; helmet and backpack in the player's colour.",
-    "pl": "Kapibum Arena: nowe chodzące kapibary – całe ciało, ruszające się nogi, obracają się w stronę ruchu; kask i plecak w kolorze gracza."
+    "en": "Kapibum Arena: realistic wooden crates – planks, grain, frame, brace and nails.",
+    "pl": "Kapibum Arena: prawdziwe drewniane skrzynie – deski, słoje, rama, poprzeczka i gwoździe."
   }
 }
