@@ -1,12 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "5.0",
+  "versionCode": 36,
+  "versionName": "5.1",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52022880,
+  "apkSize": 52080132,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26083026,
+  "apkSize64": 26140272,
   "notes": {
-    "en": "Texas Hold'em: a real casino table – leather rail, wooden trim, felt and a gold betting line.",
-    "pl": "Texas Hold'em: prawdziwy stół kasynowy – skórzana banda, drewniane wykończenie, sukno i złota linia zakładów."
+    "en": "New game: Two Shores – a village-building card duel for two",
+    "pl": "Nowa gra: Dwa Brzegi – karciany pojedynek dwóch osad dla dwojga"
   }
 }
