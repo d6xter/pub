@@ -1,12 +1,12 @@
 {
-  "versionCode": 36,
-  "versionName": "5.1",
+  "versionCode": 37,
+  "versionName": "5.2",
   "apkUrl": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games.apk",
-  "apkSize": 52080132,
+  "apkSize": 53693643,
   "apkUrl64": "https://raw.githubusercontent.com/d6xter/pub/main/airplane-games/airplane-games-arm64.apk",
-  "apkSize64": 26140272,
+  "apkSize64": 27753795,
   "notes": {
-    "en": "New game: Two Shores – a village-building card duel for two",
-    "pl": "Nowa gra: Dwa Brzegi – karciany pojedynek dwóch osad dla dwojga"
+    "en": "New game: Ashen Depths – a dark dungeon expedition for a party",
+    "pl": "Nowa gra: Popielne Głębie – mroczna wyprawa do lochu dla drużyny"
   }
 }
